@@ -87,9 +87,8 @@ footer{font-size:.9rem;color:var(--muted);display:flex;flex-direction:column;gap
 <header class="hero">
   <span class="eyebrow">Portfolio · MIS / Network / Security</span>
   <h1>許薰元</h1>
-  <p class="lead">彰化師範大學數學系，現於數位行銷公司技術部實習。工作之外自己架了一套多主機實驗室，從 Linux 強化、Windows 網域到攻防偵測都實際動手做過，並把每一步整理成文件。</p>
+  <p class="lead">彰化師範大學數學系。實習期間自己架了一套多主機實驗室，從 Linux 強化、Windows 網域到攻防偵測都實際動手做過，並把每一步整理成文件。</p>
   <div class="facts">
-    <span>目前：<b>技術部實習生（2026/08–）</b></span>
     <span>準備中：<b>Cisco CCNA</b></span>
     <span>GitHub：<b><a href="https://github.com/HHY-2404" target="_blank" rel="noopener">HHY-2404</a></b></span>
   </div>
@@ -178,7 +177,7 @@ footer{font-size:.9rem;color:var(--muted);display:flex;flex-direction:column;gap
         <li>MantisBT 依主機分專案（Ubuntu、Rocky/CentOS、Windows 監視），開單內容含來源 IP 與被掃的埠。</li>
         <li>第一次 nmap 掃描就發現內部 DNS 服務對同網段開放，已停用並修補。</li>
       </ul>
-      <p class="lesson"><b>踩到的坑：</b>sudo 與 systemd 不會讀使用者的 ~/.bashrc，環境變數抓不到 API 金鑰，改成從權限受控的設定檔讀取。多網卡主機上 scapy 要明確指定網卡，否則會監聽錯介面。</p>
+      <p class="lesson"><b>失誤紀錄：</b>sudo 與 systemd 不會讀使用者的 ~/.bashrc，環境變數抓不到 API 金鑰，改成從權限受控的設定檔讀取。多網卡主機上 scapy 要明確指定網卡，否則會監聽錯介面。</p>
       <div class="stack"><span>Python</span><span>scapy</span><span>requests</span><span>systemd</span><span>Fail2ban</span><span>MantisBT</span></div>
     </article>
 
